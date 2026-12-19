@@ -1,0 +1,13 @@
+{
+  "name": "resume-expert-skill-runtime",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Optional enhanced PDF parsing dependency for resume-expert skill (DOCX/HTML/PDF export work with zero npm dependencies).",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "optionalDependencies": {
+    "pdf-parse": "^1.1.1",
+    "mammoth": "^1.12.0"
+  }
+}

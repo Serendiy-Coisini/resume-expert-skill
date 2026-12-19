@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="28" y1="24" x2="228" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="55%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="sparkGrad" x1="150" y1="52" x2="208" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% outer padding baked in (26px margin around 204x204 rounded square) -->
+  <rect x="26" y="26" width="204" height="204" rx="46" fill="url(#bgGrad)"/>
+  <!-- Document sheet -->
+  <rect x="68" y="56" width="108" height="144" rx="14" fill="#FFFFFF" fill-opacity="0.96"/>
+  <!-- Header accent & avatar badge -->
+  <circle cx="94" cy="84" r="12" fill="#DBEAFE"/>
+  <circle cx="94" cy="81" r="4.5" fill="#2563EB"/>
+  <path d="M85 92C86.8 88.2 90.1 86.5 94 86.5C97.9 86.5 101.2 88.2 103 92" stroke="#2563EB" stroke-width="3" stroke-linecap="round"/>
+  <rect x="114" y="75" width="44" height="7" rx="3.5" fill="#1E3A8A"/>
+  <rect x="114" y="87" width="32" height="5" rx="2.5" fill="#64748B"/>
+  <!-- STAR structured bullet lines -->
+  <rect x="82" y="110" width="80" height="6" rx="3" fill="#3B82F6"/>
+  <rect x="82" y="124" width="72" height="5" rx="2.5" fill="#94A3B8"/>
+  <rect x="82" y="136" width="78" height="5" rx="2.5" fill="#94A3B8"/>
+  <rect x="82" y="154" width="60" height="6" rx="3" fill="#4F46E5"/>
+  <rect x="82" y="168" width="76" height="5" rx="2.5" fill="#94A3B8"/>
+  <rect x="82" y="180" width="54" height="5" rx="2.5" fill="#10B981"/>
+  <!-- AI Star badge -->
+  <circle cx="180" cy="82" r="24" fill="#0F172A" fill-opacity="0.88"/>
+  <path d="M180 65L184.2 77.8L197 82L184.2 86.2L180 99L175.8 86.2L163 82L175.8 77.8L180 65Z" fill="url(#sparkGrad)"/>
+</svg>

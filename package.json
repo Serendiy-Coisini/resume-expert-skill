@@ -1,0 +1,34 @@
+{
+  "name": "resume-expert-skill",
+  "version": "1.0.0",
+  "description": "AI Resume Expert Agent Skill — JD 深度对齐诊断、启发式追问、STAR 法则重构、10 问面试防御准备与 7 套 A4 矢量 PDF / Word (.docx) 零依赖导出 Skill",
+  "keywords": [
+    "agent-skill",
+    "antigravity-plugin",
+    "claude-code-skill",
+    "cursor-skill",
+    "codex-skill",
+    "resume",
+    "cv",
+    "star-method",
+    "pdf",
+    "docx"
+  ],
+  "homepage": "https://github.com/Serendiy-Coisini/resume-expert-skill",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Serendiy-Coisini/resume-expert-skill.git"
+  },
+  "author": "Serendiy-Coisini",
+  "license": "MIT",
+  "bin": {
+    "resume-expert-skill": "./scripts/install.cjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "install:skill": "node scripts/install.cjs",
+    "test": "node scripts/smoke-test.cjs"
+  }
+}

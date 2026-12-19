@@ -1,0 +1,9 @@
+node_modules/
+test-output/
+resume-output/
+tmp/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*

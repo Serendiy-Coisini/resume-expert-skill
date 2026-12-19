@@ -1,0 +1,18 @@
+{
+  "name": "resume-expert",
+  "displayName": "简历专家 (Resume Expert)",
+  "version": "1.0.0",
+  "description": "JD 对齐简历深度诊断、对话式启发追问、STAR 法则重构与 A4 矢量 PDF / Word 多模板导出技能。",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Serendiy-Coisini",
+    "url": "https://github.com/Serendiy-Coisini"
+  },
+  "homepage": "https://github.com/Serendiy-Coisini/resume-expert-skill",
+  "repository": "https://github.com/Serendiy-Coisini/resume-expert-skill",
+  "suggestedPrompts": [
+    "结合这份目标岗位 JD 深度诊断我的简历匹配度，并通过追问帮我重构 STAR 履历后导出 PDF 和 Word",
+    "帮我把这份中文简历针对外企岗位定制改写为中英双语简历，并生成 10 道高频面试追问指南 PDF",
+    "用时间轴极客模板将我的简历收敛排版为单页 A4 矢量 PDF"
+  ]
+}

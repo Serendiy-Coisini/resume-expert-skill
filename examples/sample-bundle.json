@@ -1,0 +1,292 @@
+{
+  "meta": {
+    "targetRole": "高级 AI 产品经理 (LLM / Agent 方向)",
+    "industry": "企业服务 / 智能协同 SaaS",
+    "companyType": "头部大厂 (10000人以上 · 已上市)",
+    "jobStage": "社招-中级 (3-5年工作经验 · 核心骨干)",
+    "optimizeStyle": "concise"
+  },
+  "jdAnalysis": {
+    "responsibilities": [
+      "负责企业级知识库 RAG 与多步 Agent 协同工作流的产品规划与商业化落地",
+      "主导大模型应用评测基准（Eval Benchmark）建设，驱动回答准确率、幻觉率与端到端延迟持续迭代",
+      "联动算法、后端与行业解决方案团队，沉淀可复制的 B 端高价值行业标杆案例"
+    ],
+    "hardRequirements": [
+      "3 年以上 B 端 SaaS 或 AI 产品经验，至少主导过 1 款从 0 到 1 全量上线的 LLM / RAG 应用",
+      "深入理解 Prompt Engineering、混合检索（Hybrid Search + Rerank）、Function Calling 与多轮上下文管理",
+      "具备严谨的数据驱动与评测闭环思维，熟悉 SQL / Python 数据分析及线上 A/B 实验"
+    ],
+    "implicitRequirements": [
+      "头部大厂核心骨干职级看重跨部门（算法/工程/商业化）复杂协同中的技术折中决策力与 ROI 意识",
+      "拒绝只调 Prompt 的浅层经验，需能说清 Badcase 归因分类体系与检索/生成链路的工程化降本增效手段"
+    ],
+    "keywords": [
+      "RAG",
+      "Agent 工作流",
+      "评测体系 (Eval)",
+      "Hybrid Search",
+      "Rerank",
+      "A/B 测试",
+      "商业化续费率"
+    ],
+    "idealCandidate": "兼具扎实 B 端复杂工作流抽象能力与 LLM 工程边界认知的实战型 AI 产品经理，既能定义可量化的模型评测准出标准，又能拿商业留存与效率指标说话。",
+    "coreCompetencies": [
+      {
+        "name": "RAG 与 Agent 架构产品化",
+        "importance": "high",
+        "description": "能够针对文档解析、语义切分、重排序与工具调用设计高容错产品体验"
+      },
+      {
+        "name": "自动化评测与数据飞轮",
+        "importance": "high",
+        "description": "建立 Golden Dataset 与线上负反馈回流机制，缩短模型策略迭代周期"
+      },
+      {
+        "name": "B 端场景商业价值兑现",
+        "importance": "medium",
+        "description": "把模型准确率提升转化为客户席位扩购率、活跃留存与人工替代率"
+      }
+    ]
+  },
+  "diagnosis": {
+    "overallScore": 86,
+    "dimensionScores": [
+      { "dimension": "岗位匹配度", "score": 88, "comment": "RAG 检索重构、自动化评测体系与 B 端落地履历高度契合目标大厂 JD" },
+      { "dimension": "经历表达", "score": 87, "comment": "STAR 结构完整，包含准确率、P99 延迟与商业留存等多维硬核指标" },
+      { "dimension": "关键词覆盖", "score": 85, "comment": "完整覆盖 RAG、Rerank、Agent、Eval Benchmark 与 A/B 实验核心词" },
+      { "dimension": "结构完整性", "score": 86, "comment": "摘要、核心能力矩阵、工作/项目经历与双语信息层次清晰" },
+      { "dimension": "差异化亮点", "score": 84, "comment": "从 1000+ Badcase 构建自动化评测流水线并将迭代周期从 2 周缩至 3 天极具辨识度" }
+    ],
+    "mainIssues": [
+      "原简历对 RAG 准确率提升缺少具体工程手段拆解（补充 Hybrid Search + Cross-Encoder Rerank 后已闭环）",
+      "原简历缺少推理成本与延迟约束说明（已补充首字响应 TTFT <800ms 与向量检索 P99 <15ms 口径）"
+    ],
+    "prioritySuggestions": [
+      "面试前重点复盘 1000+ Badcase 的四大归因占比（解析丢失 / 召回漏检 / 上下文截断 / 模型幻觉）",
+      "准备大厂二面常见的“通用平台能力 vs 大客户定制需求”取舍案例"
+    ]
+  },
+  "matchItems": [
+    {
+      "jdRequirement": "主导过从 0 到 1 全量上线的企业级 LLM / RAG 产品",
+      "resumeEvidence": "主导企业级 AI 知识助手从 POC 到全量上线，服务 20+ 中大型企业客户，MAU 达 50 万",
+      "evidenceStrength": "strong",
+      "needsSupplement": false,
+      "optimizationSuggestion": "保持现有量化颗粒度，面试时补充标杆客户续费与席位渗透数据"
+    },
+    {
+      "jdRequirement": "构建大模型评测基准与线上数据回流闭环",
+      "resumeEvidence": "搭建含准确率、相关性、幻觉率的自动化 Eval 流水线，迭代周期从 2 周缩短至 3 天",
+      "evidenceStrength": "strong",
+      "needsSupplement": false,
+      "optimizationSuggestion": "可准备离线评测集规模与人工一致性（Kappa 系数）口径应对技术追问"
+    }
+  ],
+  "optimizedItems": [
+    {
+      "id": "opt-1",
+      "section": "工作经历",
+      "before": "负责知识库问答准确率优化，通过调整提示词和检索策略提高了回答质量并降低了响应时间。",
+      "after": "针对企业知识库长文档问答准确率低与延迟高痛点，协同算法重构「语义分块 + Hybrid Search + Rerank 重排」检索链路及多轮上下文压缩策略，将知识问答准确率由 65% 提升至 90%，向量检索 P99 <15ms、首字响应 TTFT <800ms。",
+      "reason": "将模糊的“调整策略”具象化为工业界标准混合检索架构，并嵌入前后对比指标与延迟硬约束（含 <15ms 尖括号安全转义验证）。",
+      "riskWarning": "面试官大概率追问 65% -> 90% 的测试集样本构成，请确认离线 Golden Set 题量与评分口径一致。"
+    },
+    {
+      "id": "opt-2",
+      "section": "项目经历",
+      "before": "搭建了模型评测体系，收集用户反馈推动产品迭代，提升了活跃用户数。",
+      "after": "主导构建覆盖准确率、召回率与幻觉率的自动化评测基准（Eval Pipeline），沉淀 1,200+ 真实业务 Golden 样本与线上点踩回流飞轮，将策略发版验证周期由 2 周压缩至 3 天，支撑产品 MAU 从 20 万增长至 50 万。",
+      "reason": "突出大厂看重的体系化基建能力（Eval Pipeline + 数据飞轮），建立工程效率到业务增长的因果闭环。",
+      "riskWarning": "需区分 MAU 20 万 -> 50 万中自然流量增长与 AI 体验升级带来的留存贡献比例。"
+    }
+  ],
+  "finalResume": {
+    "personalInfo": {
+      "name": "林知远",
+      "email": "zhiyuan.lin@example.com",
+      "phone": "138-1234-5678",
+      "location": "北京"
+    },
+    "jobIntent": "高级 AI 产品经理 (LLM / Agent 方向)",
+    "summary": "4 年 B 端智能协同 SaaS 与大模型应用产品经验。主导过企业级 RAG 知识助手与多步文档协同 Agent 从 0 到 1 商业化全量落地（峰值 MAU 50 万，服务 200+ 中大型企业）；擅长混合检索链路调优、自动化 Eval 评测体系搭建与跨算法/工程团队高 ROI 敏捷交付。",
+    "coreSkills": [
+      "LLM 应用架构 (RAG / Agent / Tool Use)",
+      "自动化评测基准 (Eval & A/B 实验)",
+      "B 端 SaaS 商业化从 0 到 1",
+      "跨团队 (算法/工程/解决方案) 协同"
+    ],
+    "workExperience": [
+      {
+        "company": "星云智联科技有限公司",
+        "role": "高级 AI 产品经理",
+        "period": "2023.03 - 至今",
+        "bullets": [
+          "主导企业级 AI 知识助手从 0 到 1 产品规划与全量商业化上线，深度调研 20+ 头部客户梳理智能问答、长文洞察与工单辅助三大高价值场景，3 个月内完成 POC 到生产环境规模化交付。",
+          "针对复杂制度与技术文档问答准确率低问题，协同算法重构「语义分块 + Hybrid Search + Rerank 重排」检索管道与多轮上下文压缩机制，使回答准确率由 65% 跃升至 90%，向量检索 P99 <15ms、首字响应 TTFT <800ms。",
+          "主导构建包含准确率、忠实度与用户采纳率的自动化评测流水线（Eval Pipeline），累计沉淀 1,200+ 真实负反馈归因样本并驱动线上 A/B 迭代，推动产品月活（MAU）由 20 万增长至 50 万。"
+        ]
+      },
+      {
+        "company": "云矩企业服务有限公司",
+        "role": "SaaS 产品经理",
+        "period": "2021.07 - 2023.02",
+        "bullets": [
+          "负责企业自动化工作流引擎（Workflow Builder）核心触发器与权限模型设计，累计服务超 200 家中大型企事业单位客户，核心流程日均自动化执行超 35 万次。",
+          "基于漏斗埋点与会话回放重构新客冷启动配置引导与模板中心，将企业管理员首周核心功能激活率提升 24%，次月客户留存率提升 18%。"
+        ]
+      }
+    ],
+    "projectExperience": [
+      {
+        "name": "AI 智能多文档协同分析 Agent",
+        "role": "项目产品负责人",
+        "period": "2023.09 - 2024.04",
+        "bullets": [
+          "针对法务与投研客户跨 PDF/Word/表格对比核验耗时长痛点，规划并落地具备任务拆解、跨文档引用溯源（Citation）与结构化表格导出的多步 Agent 协同工作流，单份百页文档摘要耗时控制在 <10s，生成结果采纳率达 85%。",
+          "建立小参数模型路由降本策略（简单意图分流至轻量模型，复杂推理调用旗舰模型），在保持端到端满意度不变的前提下将单次对话平均 Token 推理成本降低 42%。"
+        ]
+      }
+    ],
+    "skillsAndTools": [
+      "Figma",
+      "Axure",
+      "SQL",
+      "Python (Pandas / Eval 脚本)",
+      "LangChain / LlamaIndex",
+      "Dify",
+      "Prompt & RAG Optimization"
+    ],
+    "education": {
+      "school": "北京科技大学",
+      "degree": "计算机科学与技术 · 工学学士",
+      "period": "2017.09 - 2021.06"
+    }
+  },
+  "englishResume": {
+    "personalInfo": {
+      "name": "Zhiyuan Lin",
+      "email": "zhiyuan.lin@example.com",
+      "phone": "+86 138-1234-5678",
+      "location": "Beijing, China"
+    },
+    "jobIntent": "Senior AI Product Manager (LLM & Agentic Workflows)",
+    "summary": "Results-driven AI Product Manager with 4 years of B2B SaaS and Enterprise LLM experience. Spearheaded 0-to-1 launches of enterprise RAG knowledge assistants and multi-step document Agents reaching 500K MAU across 200+ enterprise clients. Proven expertise in hybrid retrieval optimization, automated LLM evaluation pipelines, and cost-latency trade-offs.",
+    "coreSkills": [
+      "LLM Product Architecture (RAG & Agents)",
+      "Automated Eval Benchmarks & A/B Testing",
+      "0-to-1 Enterprise SaaS Commercialization",
+      "Cross-Functional AI/Eng Execution"
+    ],
+    "workExperience": [
+      {
+        "company": "Nebula AI Technologies Co., Ltd.",
+        "role": "Senior AI Product Manager",
+        "period": "Mar 2023 - Present",
+        "bullets": [
+          "Spearheaded the 0-to-1 roadmap and production launch of an Enterprise AI Knowledge Assistant across Q&A, long-doc synthesis, and ticket automation based on 20+ enterprise customer discoveries within 3 months.",
+          "Redesigned the RAG pipeline with semantic chunking, Hybrid Search, Cross-Encoder Reranking, and multi-turn context compression, boosting answer accuracy from 65% to 90% while maintaining vector search P99 <15ms and TTFT <800ms.",
+          "Architected an automated Evaluation Pipeline backed by 1,200+ golden user-feedback cases and online A/B testing, cutting model iteration cycles from 2 weeks to 3 days and scaling MAU from 200K to 500K."
+        ]
+      },
+      {
+        "company": "CloudMatrix Enterprise SaaS Ltd.",
+        "role": "Product Manager",
+        "period": "Jul 2021 - Feb 2023",
+        "bullets": [
+          "Owned the Low-Code Workflow Builder trigger engine and RBAC permission framework serving 200+ mid-to-large enterprises with 350K+ automated workflow executions daily.",
+          "Revamped onboarding templates via funnel analytics, increasing week-1 admin activation by 24% and month-1 retention by 18%."
+        ]
+      }
+    ],
+    "projectExperience": [
+      {
+        "name": "Multi-Document Collaborative Analysis Agent",
+        "role": "Product Lead",
+        "period": "Sep 2023 - Apr 2024",
+        "bullets": [
+          "Designed a multi-step Agent workflow with citation grounding across PDF/Word/Spreadsheet files, delivering 100-page executive summaries in <10s with an 85% user adoption rate.",
+          "Introduced tiered model-routing between lightweight and frontier LLMs, reducing average per-session inference cost by 42% without quality regression."
+        ]
+      }
+    ],
+    "skillsAndTools": [
+      "Figma",
+      "SQL",
+      "Python (Data Analysis & Eval)",
+      "LangChain / LlamaIndex",
+      "Dify",
+      "RAG & Prompt Engineering"
+    ],
+    "education": {
+      "school": "University of Science and Technology Beijing",
+      "degree": "B.Eng. in Computer Science and Technology",
+      "period": "Sep 2017 - Jun 2021"
+    }
+  },
+  "interviewPrep": {
+    "selfIntroduction": "面试官您好，我是林知远，过去 4 年一直深耕 B 端智能协同 SaaS 与大模型应用落地。近两年我在星云智联担任高级 AI 产品经理，核心负责企业级 RAG 知识助手与多文档协同 Agent 从 0 到 1 的规模化落地。\n在检索与生成效果攻坚上，我协同算法团队通过语义切块、Hybrid Search 加 Rerank 重排重构了问答链路，把复杂文档回答准确率从 65% 提升到 90%，首字延迟控制在 800 毫秒以内；为了解决大模型迭代评估难的问题，我主导搭建了包含 1200 多条真实业务样本的自动化 Eval 评测流水线，把模型和策略发版周期从 2 周压缩到 3 天，推动产品月活从 20 万增长到 50 万。看到贵团队正在大规模推进企业级 Agent 工作流商业化，我的实战经验与岗位非常契合，期待能进一步交流。",
+    "likelyQuestions": [
+      {
+        "question": "知识库准确率从 65% 提升到 90%，这 25 个百分点的提升分别来自检索层、重排层还是生成层？你们如何定位 Badcase？",
+        "suggestedAnswer": "按漏斗拆解归因：约 12% 来自文档解析与父子语义分块改造（解决表格和跨段上下文断裂），约 9% 来自 BM25 + 向量混合检索配合 Cross-Encoder Rerank（解决专有名词漏召回），约 4% 来自防幻觉拒答 Prompt 与引用约束。",
+        "evidenceNeeded": ["准备 Badcase 四象限归因占比表与离线评测集计算口径"]
+      },
+      {
+        "question": "你们的 1,200+ Golden 评测集是如何构建和维护的？LLM-as-a-Judge 与人工标注的一致性有多高？",
+        "suggestedAnswer": "采用“冷启动行业专家构造 + 线上点踩/追问负反馈每周抽样回流”双通道机制；通过固定评分 Rubric 让裁判模型与人工盲评的一致率保持在 88% 以上。",
+        "evidenceNeeded": ["自动化评测指标定义（忠实度 Faithfulness、答案相关性、召回命中率@K）"]
+      },
+      {
+        "question": "在多文档 Agent 项目中，单次对话成本降低 42% 的模型路由策略具体怎么判定边界？误判造成体验下降怎么兜底？",
+        "suggestedAnswer": "前置轻量意图分类器按任务复杂度与上下文长度分流；对边界置信度低于阈值的请求自动升级旗舰模型，并提供一键“深度重答”回退通道。",
+        "evidenceNeeded": ["路由分流比例与重答率监控指标"]
+      },
+      {
+        "question": "单份百页文档 10 秒内生成摘要且采纳率 85%，“采纳率”你们在埋点上是如何严格定义的？",
+        "suggestedAnswer": "排除单纯曝光，严格定义为生成后发生复制、插入编辑器、导出报告或点击引用溯源核验且未在 30 秒内触发负反馈重试的会话占比。",
+        "evidenceNeeded": ["核心北极星指标与辅助留存漏斗定义"]
+      },
+      {
+        "question": "B 端大客户往往要求私有化或特定格式定制，你如何平衡通用平台能力演进与大客户定制交付？",
+        "suggestedAnswer": "坚持“配置化插件吸收 80% 差异，拒绝硬编码分支”：把客户的特殊解析规则抽象成标准预处理节点沉淀回平台底座。",
+        "evidenceNeeded": ["1 个把客户定制需求成功抽象成通用高复用特性的真实案例"]
+      },
+      {
+        "question": "为什么在这个时间点看头部大厂机会？相比中型成长企业，你觉得在大厂做 AI 产品最大的挑战是什么？",
+        "suggestedAnswer": "希望在更大并发规模与更丰富生态场景下检验 Agent 商业化闭环能力；大厂跨团队边界更细，核心在于用统一评测数据说话，对齐算法与业务团队共同目标。",
+        "evidenceNeeded": ["结合目标公司公开 AI 产品线的体验思考"]
+      },
+      {
+        "question": "如果线上企业客户投诉 AI 编造了合同条款数字造成业务误导，你的产品级防幻觉机制怎么设计？",
+        "suggestedAnswer": "高风险数字/条款强制绑定原文块级高亮 Citation 溯源，置信度不足严格触发拒答，并在 UI 层透出原文对照面板让用户一秒核验。",
+        "evidenceNeeded": ["引用溯源交互设计与拒答阈值策略"]
+      },
+      {
+        "question": "MAU 从 20 万增长到 50 万的过程中，产品体验迭代和销售渠道推广各自贡献了多少？",
+        "suggestedAnswer": "实事求是拆分：渠道扩面带来新客基数，而 AI 准确率破 85% 后老客周留存和组织内自然席位裂变提升显著，准备同期群留存曲线佐证。",
+        "evidenceNeeded": ["Cohort 留存提升对比数据"]
+      },
+      {
+        "question": "从传统低代码工作流转型到 LLM Agent 工作流，你认为产品设计范式最大的本质变化是什么？",
+        "suggestedAnswer": "从确定性状态机（Deterministic DAG）转向概率性规划与确定性护栏结合（Guardrailed Autonomy），容错交互与人机协同确认点比全自动更关键。",
+        "evidenceNeeded": ["Workflow Builder 与 Agent 协同架构演进对比"]
+      },
+      {
+        "question": "如果入职后给你 90 天接手我们现有的企业知识 Agent，你的破局节奏是什么？",
+        "suggestedAnswer": "前 30 天摸底线上日志与 Badcase 分布对齐评测基准；30-60 天攻克 Top2 检索/交互卡点跑通 A/B 正向收益；60-90 天沉淀高留存行业模板规模化推广。",
+        "evidenceNeeded": ["30-60-90 天行动框架"]
+      }
+    ],
+    "evidenceToPrepare": [
+      "RAG 混合检索与自动化 Eval 流水线架构草图（脱敏版）",
+      "1,200+ Badcase 归因分布与评测 Rubric 维度说明"
+    ],
+    "possibleExaggerations": [
+      "注意主动说明 MAU 20 万 -> 50 万系产品体验升级与商业化推广共同驱动，突出自己在留存率与采纳率上的直接贡献"
+    ],
+    "dataToSupplement": [
+      "标杆 B 端客户的年度续费率（NDR）或人工客服工单替代比例"
+    ]
+  }
+}
